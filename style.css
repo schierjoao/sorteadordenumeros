@@ -1,0 +1,17 @@
+body{
+    background-color:dodgerblue ;
+}
+#main{
+    background-color: white;
+    width: 50vw;
+    height: 25vh;
+    margin: auto;
+    text-align: center;
+    margin-top: 25vh;
+    border-radius: 20px;
+
+}
+#main h1{
+    font-size: 20px;
+
+}
